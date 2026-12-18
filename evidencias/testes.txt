@@ -1,0 +1,9 @@
+test_aceita_conta_com_apostrofo_e_senha_correta (test_app.TestLogin.test_aceita_conta_com_apostrofo_e_senha_correta) ... ok
+test_entrega_sql_fixo_e_nome_separado_ao_driver (test_app.TestLogin.test_entrega_sql_fixo_e_nome_separado_ao_driver) ... ok
+test_recusa_senha_incorreta (test_app.TestLogin.test_recusa_senha_incorreta) ... ok
+test_recusa_usuario_desconhecido (test_app.TestLogin.test_recusa_usuario_desconhecido) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.325s
+
+OK

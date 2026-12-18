@@ -1,0 +1,4 @@
+Comparação local com o sobrenome fictício D'Ávila
+
+Anterior | OperationalError | near "Ávila": syntax error
+Corrigida | acesso permitido = True
