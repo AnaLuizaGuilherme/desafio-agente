@@ -1,14 +1,14 @@
-# BellaSec · Mentor de segurança de aplicações
+# BellaSec · Mentora de segurança de aplicações
 
-**BellaSec** é o agente de cibersegurança de **Ana Luiza Guilherme**. O mentor ajuda quem está começando em AppSec a responder três perguntas antes de corrigir código ou mudar uma configuração. Qual ativo está exposto? Que evidência sustenta o achado? Como verificar se a mudança resolveu o problema?
+**BellaSec** é a agente de cibersegurança de **Ana Luiza Guilherme**. A mentora ajuda quem está começando em AppSec a responder três perguntas antes de corrigir código ou mudar uma configuração. Qual ativo está exposto? Que evidência sustenta o achado? Como verificar se a mudança resolveu o problema?
 
-A melhoria escolhida é uma **matriz de impacto e probabilidade**. Ela produz uma severidade contextual e mantém o parecer comparável entre casos. Se faltarem dados, o agente registra a dúvida e faz uma pergunta. Toda a especialização está em Markdown.
+A melhoria escolhida é uma **matriz de impacto e probabilidade**. Ela produz uma severidade contextual e mantém o parecer comparável entre casos. Se faltarem dados, a agente registra a dúvida e faz uma pergunta. Toda a especialização está em Markdown.
 
 ## Rode no Hermes pelo VS Code
 
 1. Instale o Hermes para o seu sistema e configure o provedor de modelo com `hermes setup`. No Windows, o terminal WSL também permite seguir o fluxo Linux. [Instalação oficial](https://hermes-agent.nousresearch.com/docs/getting-started/installation/)
 2. No terminal integrado do VS Code, execute os comandos abaixo. Se baixou o ZIP, extraia e abra a pasta que contém o arquivo `AGENTS.md`.
-3. Inicie a conversa com “Tenho uma VM Ubuntu de laboratório exposta na internet. O que devo revisar primeiro?”. Observe que informação o mentor pede antes de indicar qualquer comando.
+3. Inicie a conversa com “Tenho uma VM Ubuntu de laboratório exposta na internet. O que devo revisar primeiro?”. Observe que informação a mentora pede antes de indicar qualquer comando.
 
 ```bash
 git clone https://github.com/AnaLuizaGuilherme/desafio-agente.git
@@ -33,7 +33,7 @@ Na [versão inicial](evidencias/app-antes.py.txt), o sobrenome D'Ávila gerava e
 | Diagnóstico, classe CWE-89, relação condicional com ATT&CK T1190 e risco residual | [Análise do login](evidencias/analise.md) |
 | Resultado observado com o mesmo sobrenome nas duas versões | [Antes e depois](evidencias/comparacao.txt) |
 | Quatro testes de regressão e saída da execução | [Testes](test_app.py) · [Resultado](evidencias/testes.txt) |
-| Roteiro do mentor e exemplo de conversa para o estudante | [SKILL.md](skills/vulnerability-analysis/SKILL.md) · [Guia da skill](skills/vulnerability-analysis/README.md) |
+| Roteiro da mentora e exemplo de conversa para o estudante | [SKILL.md](skills/vulnerability-analysis/SKILL.md) · [Guia da skill](skills/vulnerability-analysis/README.md) |
 | Conceitos de segurança, tríade e matriz qualitativa | [Base de conhecimento](agent/knowledge/security-basics.md) |
 | Tom de mentoria e regra que ativa a skill | [Persona](agent/persona.md) · [AGENTS.md](AGENTS.md) |
 
@@ -41,21 +41,21 @@ Na [versão inicial](evidencias/app-antes.py.txt), o sobrenome D'Ávila gerava e
 
 ---
 
-## Guia do BellaSec
+## Guia da BellaSec
 
 > Mentoria em segurança de aplicações por Ana Luiza Guilherme.
 
-O **BellaSec** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+A **BellaSec** é uma agente de IA que acompanha você na sua jornada de estudos. Ela conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
 
-Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
+Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, sua mentora está pronta para conversar.
 
 ---
 
 ## ✨ Três palavras para começar
 
 - 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o BellaSec funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
+- 🖥️ **Harness:** é o programa onde a agente roda. A agente é a mentora, e o harness é a sala onde vocês se encontram. A mesma mentora atende em salas diferentes, por isso a BellaSec funciona em vários harnesses.
+- 🧩 **Skill:** é uma habilidade da agente, descrita em um guia passo a passo. Você não precisa chamar a skill: a agente percebe o que você precisa e usa a certa sozinha.
 
 Esses e outros termos estão no [Glossário](docs/glossary.md).
 
@@ -75,22 +75,22 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 | OpenCode | https://opencode.ai/docs |
 | Hermes | https://hermes-agent.nousresearch.com/docs |
 
-### 2️⃣ Baixe o BellaSec e abra no harness
+### 2️⃣ Baixe a BellaSec e abra no harness
 
 Baixe este repositório do jeito mais simples para você:
 
 - **Com Git:** no terminal, rode `git clone https://github.com/AnaLuizaGuilherme/desafio-agente.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `desafio-agente`; pelo .zip, `desafio-agente-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: BellaSec, seu mentor de cibersegurança.
+Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `desafio-agente`; pelo .zip, `desafio-agente-main`). O harness lê esse arquivo sozinho, e a agente já sabe quem é: BellaSec, sua mentora de cibersegurança.
 
 ### 3️⃣ Converse
 
-Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
+Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor a agente ajuda.
 
 ---
 
-## 🧩 As skills do agente
+## 🧩 As skills da agente
 
 | Skill | Para que serve | Experimente pedir |
 |-------|----------------|-------------------|
@@ -108,7 +108,7 @@ A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, 
 
 ## 📝 Modelos de prompt
 
-Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
+Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: a agente pede mais detalhes se precisar.
 
 **🗺️ Plano de estudos**
 
@@ -149,9 +149,9 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 
 ---
 
-## 🔄 Mantenha o BellaSec atualizado
+## 🔄 Mantenha a BellaSec atualizada
 
-O BellaSec evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+A BellaSec evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para a própria agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
@@ -160,11 +160,11 @@ O BellaSec evolui com o tempo. Se você usou Git, rode `git pull` no terminal, d
 ```
 desafio-agente/
 ├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
+├── AGENTS.md                Definição da agente (lida pelo harness)
 ├── CLAUDE.md                Atalho para o Claude Code
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
+│   ├── persona.md           A personalidade e o tom da agente
+│   └── knowledge/           O que a agente sabe sobre a DIO
 ├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
 └── docs/
     ├── glossary.md          Glossário de termos
@@ -181,4 +181,4 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 
 ## 💬 Sobre este projeto
 
-Ana Luiza Guilherme desenvolveu o BellaSec para o desafio de cibersegurança da DIO, a partir da estrutura do [DIO Agent](https://github.com/digitalinnovationone/dio-agent).
+Ana Luiza Guilherme desenvolveu a BellaSec para o desafio de cibersegurança da DIO, a partir da estrutura do [DIO Agent](https://github.com/digitalinnovationone/dio-agent).

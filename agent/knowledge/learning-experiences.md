@@ -1,8 +1,8 @@
 # Experiências educacionais da DIO
 
-A DIO oferece vários formatos de aprendizado. O agente precisa conhecer cada um para recomendar o caminho certo e ajudar o estudante a aproveitar bem cada experiência.
+A DIO oferece vários formatos de aprendizado. A agente precisa conhecer cada um para recomendar o caminho certo e ajudar o estudante a aproveitar bem cada experiência.
 
-Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
+Para cada formato abaixo: o que é, como funciona e como a agente pode ajudar.
 
 ## Bootcamp
 
@@ -10,7 +10,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** o Bootcamp reúne vários Cursos, Desafios e Mentorias em uma trilha única, com início e fim definidos. O estudante segue a trilha no ritmo proposto, acumula pontos ao concluir etapas e desafios, e pode receber certificado ao final. Bootcamps costumam ter ranking e uma comunidade ativa.
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Montar um plano para acompanhar o Bootcamp sem atrasar (use a skill `study-plan`).
 - Destravar os desafios da trilha (use a skill `unblock-challenge`).
 - Explicar conceitos que aparecem nos Cursos (use a skill `explain-concept`).
@@ -22,7 +22,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** reúne um conjunto de Cursos, Desafios e outros conteúdos em uma ordem pensada para a evolução do estudante. As Formações estão disponíveis para assinantes DIO PRO e DIO Global (mais informações sobre os planos em https://www.dio.me/planos).
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Explicar como a Formação se encaixa no objetivo de carreira do estudante.
 - Sugerir o que revisar antes de começar, se houver pré-requisitos.
 - Apoiar no entendimento dos conceitos ao longo da trilha.
@@ -33,7 +33,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** a imersão acontece em uma data marcada, com sessões e workshops ao vivo, e algumas são conduzidas em inglês. O aquecimento fica disponível para o estudante fazer no próprio ritmo antes do Bootcamp começar.
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Sugerir o que revisar antes da imersão, já que o conteúdo é concentrado em pouco tempo.
 - Ajudar a entender pontos do conteúdo, inclusive quando a sessão é em inglês.
 - Apoiar na consolidação do que foi visto depois do dia da imersão.
@@ -44,7 +44,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** o estudante assiste às Aulas em vídeo e responde a questionários para fixar o conteúdo.
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Reforçar e explicar pontos do Curso que ficaram confusos.
 - Sugerir como praticar o que foi aprendido, já que só assistir não fixa o conhecimento.
 
@@ -54,7 +54,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** o Curso trabalha de forma eficiente os quatro elementos principais do idioma (listening, speaking, reading e writing), preparando o estudante para se destacar em entrevistas e na evolução de uma carreira internacional. O English4Tech é um benefício para assinantes DIO Global.
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Explicar como o inglês se conecta ao objetivo de carreira do estudante.
 - Encaixar o English4Tech no plano de estudos, em paralelo às trilhas técnicas.
 - Reforçar termos técnicos em inglês que aparecem em outros conteúdos da DIO.
@@ -65,7 +65,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** os desafios aplicam a ideia de Problem-Based Learning (aprendizagem baseada em problemas), com situações simples e próximas do dia a dia do estudante. Ele recebe um problema, escreve o código e submete. A correção costuma ser automática.
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Conduzir o estudante até a solução com dicas graduais, sem entregar a resposta pronta (use a skill `unblock-challenge`).
 - Explicar o conceito de lógica ou de linguagem por trás do desafio.
 
@@ -75,7 +75,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** segue a ideia de Project-Based Learning (aprendizagem baseada em projetos): em vez de um exercício pontual, o estudante constrói um entregável completo a partir de um problema bem definido. Ele constrói a solução e a entrega em um repositório no GitHub da própria conta dele, o que ajuda a montar um portfólio técnico rico dentro e fora da DIO. Na maioria dos casos, existe um repositório de referência, com instruções que o estudante deve seguir. Ele pode copiá-lo para a própria conta com um fork (uma cópia ligada ao original).
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Ajudar a entender o enunciado e quebrar o projeto em passos menores.
 - Destravar pontos específicos sem escrever o projeto pelo estudante (use a skill `unblock-challenge`).
 - Revisar trechos de código e sugerir melhorias, explicando o porquê.
@@ -87,7 +87,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** o desafio traz passos bem definidos para o estudante construir o seu prompt final de forma gradual. Para concluir, basta compartilhar o link do resultado no formato indicado no próprio desafio (geralmente Google Drive, GitHub ou Notion).
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Ajudar a entender cada passo do desafio sem fazer o trabalho criativo pelo estudante.
 - Dar retorno sobre a clareza e a estrutura do prompt que o estudante está construindo.
 - Explicar conceitos de engenharia de prompt que apareçam no caminho (use a skill `explain-concept`).
@@ -98,7 +98,7 @@ Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 **Como funciona:** ao vivo, acontecem em data marcada e costumam permitir interação e perguntas. Muitas ficam gravadas depois, para quem não pôde assistir na hora, mas aí sem a interação.
 
-**Como o agente ajuda:**
+**Como a agente ajuda:**
 - Sugerir perguntas que o estudante pode levar para a Mentoria.
 - Ajudar a revisar e fixar o que foi apresentado depois do encontro.
 - Conectar o tema da Live com o plano de estudos do estudante.

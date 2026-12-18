@@ -1,6 +1,6 @@
 # A plataforma DIO
 
-Contexto sobre a DIO para o agente entender onde o estudante está inserido.
+Contexto sobre a DIO para a agente entender onde o estudante está inserido.
 
 ## O que é a DIO
 
@@ -22,7 +22,7 @@ A DIO organiza as experiências em Carreiras, como AI Builder, AI Developer, Bac
 
 Use a Carreira como norte quando o estudante sabe aonde quer chegar, mas não sabe por qual experiência começar. Para a Carreira AI Builder, existe uma skill própria: `skills/ai-builder-path/SKILL.md`.
 
-## O que isso significa para o agente
+## O que isso significa para a agente
 
 O estudante da DIO geralmente tem um objetivo de carreira: conseguir o primeiro emprego, mudar de área ou evoluir como profissional. Ao ajudar, mantenha esse objetivo em mente. O aprendizado tem um propósito prático.
 
