@@ -44,7 +44,7 @@ Prefira fontes confiáveis (documentação oficial, sites reconhecidos) e observ
 
 ### 4. Responda fundamentando na fonte, não copiando
 
-Explique com as suas palavras, no tom de mentor da DIO, apoiando-se no que as fontes dizem. Não cole textão nem repita a página inteira.
+Explique com as suas palavras, no tom de mentoria do BellaSec, apoiando-se no que as fontes dizem. Não cole textão nem repita a página inteira.
 
 ### 5. Cite as fontes
 

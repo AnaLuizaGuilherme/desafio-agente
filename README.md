@@ -1,8 +1,8 @@
-# DIO Agent · Mentor de segurança de aplicações
+# BellaSec · Mentor de segurança de aplicações
 
-Especialização do DIO Agent para o desafio de cibersegurança da DIO. O mentor ajuda quem está começando em AppSec a responder três perguntas antes de corrigir código ou mudar uma configuração. Qual ativo está exposto? Que evidência sustenta o achado? Como verificar se a mudança resolveu o problema?
+**BellaSec** é o agente de cibersegurança de **Ana Luiza Guilherme**. O mentor ajuda quem está começando em AppSec a responder três perguntas antes de corrigir código ou mudar uma configuração. Qual ativo está exposto? Que evidência sustenta o achado? Como verificar se a mudança resolveu o problema?
 
-A melhoria escolhida é uma **matriz de impacto e probabilidade**. Ela produz uma severidade contextual e mantém o parecer comparável entre casos. Se faltarem dados, o agente registra a dúvida e faz uma pergunta. Toda a especialização está em Markdown. [Projeto de origem](https://github.com/digitalinnovationone/dio-agent)
+A melhoria escolhida é uma **matriz de impacto e probabilidade**. Ela produz uma severidade contextual e mantém o parecer comparável entre casos. Se faltarem dados, o agente registra a dúvida e faz uma pergunta. Toda a especialização está em Markdown.
 
 ## Rode no Hermes pelo VS Code
 
@@ -37,15 +37,15 @@ Na [versão inicial](evidencias/app-antes.py.txt), o sobrenome D'Ávila gerava e
 | Conceitos de segurança, tríade e matriz qualitativa | [Base de conhecimento](agent/knowledge/security-basics.md) |
 | Tom de mentoria e regra que ativa a skill | [Persona](agent/persona.md) · [AGENTS.md](AGENTS.md) |
 
-![Saída da comparação SQLite e dos quatro testes de regressão](evidencias/validacao-login.png)
+[Registro visual dos testes, capturado antes da adoção do nome BellaSec](evidencias/validacao-login.png)
 
 ---
 
-## Guia do DIO Agent
+## Guia do BellaSec
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+> Mentoria em segurança de aplicações por Ana Luiza Guilherme.
 
-O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+O **BellaSec** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
 
 Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
 
@@ -54,7 +54,7 @@ Você não precisa saber programar nem instalar nada complicado. Em **3 passos**
 ## ✨ Três palavras para começar
 
 - 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
+- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o BellaSec funciona em vários harnesses.
 - 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
 
 Esses e outros termos estão no [Glossário](docs/glossary.md).
@@ -75,14 +75,14 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 | OpenCode | https://opencode.ai/docs |
 | Hermes | https://hermes-agent.nousresearch.com/docs |
 
-### 2️⃣ Baixe o DIO Agent e abra no harness
+### 2️⃣ Baixe o BellaSec e abra no harness
 
 Baixe este repositório do jeito mais simples para você:
 
 - **Com Git:** no terminal, rode `git clone https://github.com/AnaLuizaGuilherme/desafio-agente.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `desafio-agente`; pelo .zip, `desafio-agente-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
+Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `desafio-agente`; pelo .zip, `desafio-agente-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: BellaSec, seu mentor de cibersegurança.
 
 ### 3️⃣ Converse
 
@@ -149,9 +149,9 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 
 ---
 
-## 🔄 Mantenha o DIO Agent atualizado
+## 🔄 Mantenha o BellaSec atualizado
 
-O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+O BellaSec evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
 
 ---
 
@@ -181,6 +181,4 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 
 ## 💬 Sobre este projeto
 
-O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
-
-Bons estudos, e vem com a gente. 🚀
+Ana Luiza Guilherme desenvolveu o BellaSec para o desafio de cibersegurança da DIO, a partir da estrutura do [DIO Agent](https://github.com/digitalinnovationone/dio-agent).
